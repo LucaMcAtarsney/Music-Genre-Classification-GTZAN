@@ -1,0 +1,10 @@
+my_spectrograms/
+
+Data/
+
+.venv/
+
+__pycache__/
+*.pyc
+
+.DS_Store
